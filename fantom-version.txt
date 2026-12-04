@@ -1,6 +1,6 @@
 # manifesto de atualizacao do Fantom OpenCodeEdition
-# a versao vale pelo NOME do exe: FantomOpenCodeEdition_1.1.9.exe -> 1.1.9
-version=1.1.9
-exe=https://raw.githubusercontent.com/teteuzao/fantom-updates/refs/heads/main/FantomOpenCodeEdition_1.1.9.exe
-notes=1.1.9: atualizacao agora apaga o exe antigo depois de copiar a versao nova; nao fica mais FantomOpenCodeEdition_x.y.z.exe.old na pasta. O script espera o programa fechar, copia o novo, confere e so entao remove o antigo (com ate 10 tentativas); se nao conseguir apagar, registra no log e segue abrindo a versao nova.
-sha256=784df2f84a49c54e01b18167dffc2f064940de8ae4292c4b17498721946350df
+# a versao vale pelo NOME do exe: FantomOpenCodeEdition_1.2.0.exe -> 1.2.0
+version=1.2.0
+exe=https://raw.githubusercontent.com/teteuzao/fantom-updates/refs/heads/main/FantomOpenCodeEdition_1.2.0.exe
+notes=1.2.0: compactacao automatica desligada de vez — quando o contexto estoura, o Fantom nao chama mais a compactacao sozinho; a sessao fica bloqueada e o aviso orienta abrir uma conversa nova ou usar o menu Resetar tokens. O card interno de compactacao (ASSISTENTE · compaction, tipo "contexto enxugado. continuando.") tambem nao aparece mais: a mensagem do agente compaction e bloqueada na raiz, nenhuma view e criada, a parte nao alimenta delta e, se a view ja tiver sido montada antes do agente chegar, ela e removida na hora. Vale tambem ao abrir conversas antigas que ja tenham esse registro salvo. A compactacao manual do menu continua existindo, mas o resumo nunca vira tela; contexto, tokens e rede de seguranca seguem intactos.
+sha256=6d95390f27a62dd3838d779586311b71423d41a98027f07e25fe4b52657ae127
