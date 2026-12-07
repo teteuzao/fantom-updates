@@ -1,6 +1,6 @@
 # manifesto de atualizacao do Fantom OpenCodeEdition
-# a versao vale pelo NOME do exe: FantomOpenCodeEdition_1.2.1.exe -> 1.2.1
-version=1.2.1
-exe=https://raw.githubusercontent.com/teteuzao/fantom-updates/refs/heads/main/FantomOpenCodeEdition_1.2.1.exe
-notes=1.2.1: tool "question" do opencode funcionando no Fantom — quando o agente pausa para perguntar, o app abre uma janela com as perguntas, opcoes (radio para escolha unica, checkbox para multipla) e campo de resposta livre; a resposta vai por POST /question/{id}/reply e o botao Rejeitar usa /question/{id}/reject. Uma janela por vez, o resto entra na fila, e ao abrir a conversa o app varre o servidor para pegar pergunta pendente que tenha passado. A pergunta nao se perde mais quando o dono troca de conversa, minimiza o app ou fecha e reabre: o app varre /question sem filtro de sessao a cada 4 segundos, avisa no canto com som e abre a janela em primeiro plano (topmost, na barra), com o nome da conversa de origem. Compactacao continua arrancada: sem compactacao automatica, sem item "Resetar tokens" nos menus e o card do agente compaction nunca vira tela.
-sha256=89e3f9fcc82be292444f5f907911de540e53e14d472f88280a92b7a1eaf628a2
+# a versao vale pelo NOME do exe: FantomOpenCodeEdition_1.2.2.exe -> 1.2.2
+version=1.2.2
+exe=https://raw.githubusercontent.com/teteuzao/fantom-updates/refs/heads/main/FantomOpenCodeEdition_1.2.2.exe
+notes=1.2.2: troca de IP e reset agora procuram um IP sem cota queimada. O pool grava cada IP com o prazo da cota (retry-after do header ou "try again in X" / "resets at HH:MM" lido da mensagem do provedor), recusa IP em cooldown e IP que ja foi aceito num reset recente (janela de 15 min), verifica se a cota do IP atual venceu e mostra o proximo horario livre; o fallback que aceitava IP queimado foi removido. As sessoes das outras conversas continuam rodando em segundo plano: pump das filas a cada 2 segundos, watchdog dos streams SSE a cada 20 segundos, rearme da fila quando uma sessao de fundo da erro, e o envio forcado segura a fila (ForceHold) para o idle do abort nao mandar a mensagem antiga no lugar da nova. O menu da mensagem ganhou "Forçar envio do campo agora", separado de "Reenviar esta mensagem".
+sha256=b2f869c7b03550e36261745b474b8c62690b5132a302d3a31a3fcdc71e051d34
