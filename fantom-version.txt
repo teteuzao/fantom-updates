@@ -1,6 +1,6 @@
 # manifesto de atualizacao do Fantom OpenCodeEdition
-# a versao vale pelo NOME do exe: FantomOpenCodeEdition_1.2.2.exe -> 1.2.2
-version=1.2.2
-exe=https://raw.githubusercontent.com/teteuzao/fantom-updates/refs/heads/main/FantomOpenCodeEdition_1.2.2.exe
-notes=1.2.2: troca de IP e reset agora procuram um IP sem cota queimada. O pool grava cada IP com o prazo da cota (retry-after do header ou "try again in X" / "resets at HH:MM" lido da mensagem do provedor), recusa IP em cooldown e IP que ja foi aceito num reset recente (janela de 15 min), verifica se a cota do IP atual venceu e mostra o proximo horario livre; o fallback que aceitava IP queimado foi removido. As sessoes das outras conversas continuam rodando em segundo plano: pump das filas a cada 2 segundos, watchdog dos streams SSE a cada 20 segundos, rearme da fila quando uma sessao de fundo da erro, e o envio forcado segura a fila (ForceHold) para o idle do abort nao mandar a mensagem antiga no lugar da nova. O menu da mensagem ganhou "Forçar envio do campo agora", separado de "Reenviar esta mensagem".
-sha256=b2f869c7b03550e36261745b474b8c62690b5132a302d3a31a3fcdc71e051d34
+# a versao vale pelo NOME do exe: FantomOpenCodeEdition_1.2.3.exe -> 1.2.3
+version=1.2.3
+exe=https://raw.githubusercontent.com/teteuzao/fantom-updates/refs/heads/main/FantomOpenCodeEdition_1.2.3.exe
+notes=1.2.3: corrige o servidor do opencode que nao iniciava quando a pasta de trabalho salva tinha sido apagada ou movida. Antes o programa jogava essa pasta inexistente no diretorio de trabalho do processo do opencode, o Process.Start estourava com "O nome do diretorio e invalido" e o servidor nunca subia (aparecia "Nao foi possivel iniciar o servidor do opencode"). Agora a pasta e validada antes de subir: se sumiu, o programa cai para a pasta do usuario (ou a pasta do proprio app), refaz a ultima pasta valida, regrava o lastfolder e mantem o ?directory= coerente com o processo. Mesmo com a pasta apagada com o programa aberto, o servidor sobe em vez de travar.
+sha256=3086e7d8f1479724196b0d5ee4d5b140c29781b4aae961304bc7436c4d117fcb
