@@ -1,6 +1,6 @@
 # manifesto de atualizacao do Fantom OpenCodeEdition
-# a versao vale pelo NOME do exe: FantomOpenCodeEdition_1.2.5.exe -> 1.2.5
-version=1.2.5
-exe=https://raw.githubusercontent.com/teteuzao/fantom-updates/refs/heads/main/FantomOpenCodeEdition_1.2.5.exe
-notes=1.2.5: cliente e FantomADM passam a rodar no mesmo motor. A lista de conversas agora vem da rota global /api/session, que enxerga todas as pastas do banco do opencode, e e mesclada com a lista legada da pasta aberta sem duplicar. Assim as mesmas sessoes aparecem nos dois exes e continuam funcionando ao abrir uma conversa criada no outro. Ao subir, o app tenta adotar o servidor opencode ja vivo anunciado em serverport.txt e usa a mesma porta, mesmas regras de IP e mesmo banco em vez de abrir um segundo motor; fechar o app que adotou nao derruba o servidor do outro, e so o dono apaga o anuncio de porta. A criacao de conversa continua confirmando o id no servidor V2 e caindo para a rota legada quando o id nao existe.
-sha256=a5b597145434ff157d8a866862394cc8d14139dee5dde5890a82069351fa0470
+# a versao vale pelo NOME do exe: FantomOpenCodeEdition_1.2.6.exe -> 1.2.6
+version=1.2.6
+exe=https://raw.githubusercontent.com/teteuzao/fantom-updates/refs/heads/main/FantomOpenCodeEdition_1.2.6.exe
+notes=1.2.6: corrige a fila de espera com anexo, que cobria o campo de mensagem e deixava a tela preta. Com imagem anexada a caixa da fila cresce (miniatura de 44px no topo), e com tres itens a pilha passava da altura do painel central: como o painel fica na frente, ele engolia o compositor inteiro. Agora a fila tem rolagem propria e um teto de 2/5 da altura do centro, entao nunca passa na frente do campo de mensagem; o cabecalho rola junto, as larguras descontam a barra de rolagem e o rebuild das caixas nao reentra mais pelo evento de texto. Mantem tudo da 1.2.5: cliente e ADM no mesmo motor, sessoes globais iguais nos dois exes, criacao de conversa confirmada no servidor e miniaturas na fila.
+sha256=7b028e5ef36a44d121a9b1ba886d3f08a9a85c55002c7393390915ab65431f9c
