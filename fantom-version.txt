@@ -1,6 +1,6 @@
 # manifesto de atualizacao do Fantom OpenCodeEdition
-# a versao vale pelo NOME do exe: FantomOpenCodeEdition_1.2.3.exe -> 1.2.3
-version=1.2.3
-exe=https://raw.githubusercontent.com/teteuzao/fantom-updates/refs/heads/main/FantomOpenCodeEdition_1.2.3.exe
-notes=1.2.3: corrige o servidor do opencode que nao iniciava quando a pasta de trabalho salva tinha sido apagada ou movida. Antes o programa jogava essa pasta inexistente no diretorio de trabalho do processo do opencode, o Process.Start estourava com "O nome do diretorio e invalido" e o servidor nunca subia (aparecia "Nao foi possivel iniciar o servidor do opencode"). Agora a pasta e validada antes de subir: se sumiu, o programa cai para a pasta do usuario (ou a pasta do proprio app), refaz a ultima pasta valida, regrava o lastfolder e mantem o ?directory= coerente com o processo. Mesmo com a pasta apagada com o programa aberto, o servidor sobe em vez de travar.
-sha256=3086e7d8f1479724196b0d5ee4d5b140c29781b4aae961304bc7436c4d117fcb
+# a versao vale pelo NOME do exe: FantomOpenCodeEdition_1.2.5.exe -> 1.2.5
+version=1.2.5
+exe=https://raw.githubusercontent.com/teteuzao/fantom-updates/refs/heads/main/FantomOpenCodeEdition_1.2.5.exe
+notes=1.2.5: cliente e FantomADM passam a rodar no mesmo motor. A lista de conversas agora vem da rota global /api/session, que enxerga todas as pastas do banco do opencode, e e mesclada com a lista legada da pasta aberta sem duplicar. Assim as mesmas sessoes aparecem nos dois exes e continuam funcionando ao abrir uma conversa criada no outro. Ao subir, o app tenta adotar o servidor opencode ja vivo anunciado em serverport.txt e usa a mesma porta, mesmas regras de IP e mesmo banco em vez de abrir um segundo motor; fechar o app que adotou nao derruba o servidor do outro, e so o dono apaga o anuncio de porta. A criacao de conversa continua confirmando o id no servidor V2 e caindo para a rota legada quando o id nao existe.
+sha256=a5b597145434ff157d8a866862394cc8d14139dee5dde5890a82069351fa0470
