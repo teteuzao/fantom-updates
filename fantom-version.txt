@@ -1,6 +1,6 @@
 # manifesto de atualizacao do Fantom OpenCodeEdition
-# a versao vale pelo NOME do exe: FantomOpenCodeEdition_1.2.6.exe -> 1.2.6
-version=1.2.6
-exe=https://raw.githubusercontent.com/teteuzao/fantom-updates/refs/heads/main/FantomOpenCodeEdition_1.2.6.exe
-notes=1.2.6: corrige a fila de espera com anexo, que cobria o campo de mensagem e deixava a tela preta. Com imagem anexada a caixa da fila cresce (miniatura de 44px no topo), e com tres itens a pilha passava da altura do painel central: como o painel fica na frente, ele engolia o compositor inteiro. Agora a fila tem rolagem propria e um teto de 2/5 da altura do centro, entao nunca passa na frente do campo de mensagem; o cabecalho rola junto, as larguras descontam a barra de rolagem e o rebuild das caixas nao reentra mais pelo evento de texto. Mantem tudo da 1.2.5: cliente e ADM no mesmo motor, sessoes globais iguais nos dois exes, criacao de conversa confirmada no servidor e miniaturas na fila.
-sha256=7b028e5ef36a44d121a9b1ba886d3f08a9a85c55002c7393390915ab65431f9c
+# a versao vale pelo NOME do exe: FantomOpenCodeEdition_1.3.0.exe -> 1.3.0
+version=1.3.0
+exe=https://raw.githubusercontent.com/teteuzao/fantom-updates/refs/heads/main/FantomOpenCodeEdition_1.3.0.exe
+notes=1.3.0: navegador de automacao em segundo plano de verdade. No modo automacao, o botao "ocultar" manda a janela para fora da tela e tira da barra de tarefas: o site continua carregado, os cliques/preenchimentos/JS seguem rodando e o "capturar" continua salvando PNG em Downloads\FantomTestes. Para voltar, use o botao "mostrar" na barra, o menu do navegador ou o menu do Fantom > "Mostrar navegador de automacao". Reabrir a tela secundaria nao recarrega mais a pagina: so traz a janela de volta, preservando o estado do teste. O painel de apps continua igual (clique por PostMessage sem mexer no mouse, "clique real" para Chromium/Electron, digitar, capturar, fora da tela e restaurar). Mantem a 1.2.9: tela secundaria web com automacao, listar elementos, captura e troca de IP automatica da 1.2.8.
+sha256=5e5d5b9b49d153e08b492f0c8d3e45e733a01cac132b8320fc130d4477dabb63
