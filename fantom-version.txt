@@ -1,6 +1,6 @@
 # manifesto de atualizacao do Fantom OpenCodeEdition
-# a versao vale pelo NOME do exe: FantomOpenCodeEdition_1.3.0.exe -> 1.3.0
-version=1.3.0
-exe=https://raw.githubusercontent.com/teteuzao/fantom-updates/refs/heads/main/FantomOpenCodeEdition_1.3.0.exe
-notes=1.3.0: navegador de automacao em segundo plano de verdade. No modo automacao, o botao "ocultar" manda a janela para fora da tela e tira da barra de tarefas: o site continua carregado, os cliques/preenchimentos/JS seguem rodando e o "capturar" continua salvando PNG em Downloads\FantomTestes. Para voltar, use o botao "mostrar" na barra, o menu do navegador ou o menu do Fantom > "Mostrar navegador de automacao". Reabrir a tela secundaria nao recarrega mais a pagina: so traz a janela de volta, preservando o estado do teste. O painel de apps continua igual (clique por PostMessage sem mexer no mouse, "clique real" para Chromium/Electron, digitar, capturar, fora da tela e restaurar). Mantem a 1.2.9: tela secundaria web com automacao, listar elementos, captura e troca de IP automatica da 1.2.8.
-sha256=5e5d5b9b49d153e08b492f0c8d3e45e733a01cac132b8320fc130d4477dabb63
+# a versao vale pelo NOME do exe: FantomOpenCodeEdition_1.3.2.exe -> 1.3.2
+version=1.3.2
+exe=https://raw.githubusercontent.com/teteuzao/fantom-updates/refs/heads/main/FantomOpenCodeEdition_1.3.2.exe
+notes=1.3.2: a troca de IP agora valida de verdade que o IP mudou no Cloudflare WARP. O IP e lido somente pelo proxy do WARP (nunca pelo IP direto da conexao), sem cache e esperando o proxy local subir de verdade. Se o WARP continuar no mesmo IP, o app repete o registro e a conexao ate sair um IP diferente, confere que o IP lido nao e o mesmo da conexao direta (fora do WARP) e confirma com uma segunda leitura pelo proxy antes de aceitar. So depois disso o IP e gravado no pool e mostrado como trocado. Tambem traz as correcoes da 1.3.1: limite/cota nao reenvia mais mensagem sozinha, o IP que estourou fica bloqueado ate o reset real da cota, opcao de desligar o WARP e usar o IP direto, e o app nao adota mais servidor com modo de proxy diferente.
+sha256=d94a6edca40c0d67006c8665db9933610ddfba2e1c4be1b66ed106acdfa0dd20
