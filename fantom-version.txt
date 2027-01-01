@@ -1,6 +1,6 @@
 # manifesto de atualizacao do Fantom OpenCodeEdition
-# a versao vale pelo NOME do exe: FantomOpenCodeEdition_1.3.2.exe -> 1.3.2
-version=1.3.2
-exe=https://raw.githubusercontent.com/teteuzao/fantom-updates/refs/heads/main/FantomOpenCodeEdition_1.3.2.exe
-notes=1.3.2: a troca de IP agora valida de verdade que o IP mudou no Cloudflare WARP. O IP e lido somente pelo proxy do WARP (nunca pelo IP direto da conexao), sem cache e esperando o proxy local subir de verdade. Se o WARP continuar no mesmo IP, o app repete o registro e a conexao ate sair um IP diferente, confere que o IP lido nao e o mesmo da conexao direta (fora do WARP) e confirma com uma segunda leitura pelo proxy antes de aceitar. So depois disso o IP e gravado no pool e mostrado como trocado. Tambem traz as correcoes da 1.3.1: limite/cota nao reenvia mais mensagem sozinha, o IP que estourou fica bloqueado ate o reset real da cota, opcao de desligar o WARP e usar o IP direto, e o app nao adota mais servidor com modo de proxy diferente.
-sha256=d94a6edca40c0d67006c8665db9933610ddfba2e1c4be1b66ed106acdfa0dd20
+# a versao vale pelo NOME do exe: FantomOpenCodeEdition_1.3.3.exe -> 1.3.3
+version=1.3.3
+exe=https://raw.githubusercontent.com/teteuzao/fantom-updates/refs/heads/main/FantomOpenCodeEdition_1.3.3.exe
+notes=1.3.3: botao "limpar" no cabecalho da conversa (ao lado de "logs") e no menu "..." > "Limpar contexto (resumir e continuar)". Ele pede ao opencode para resumir a conversa e usa o resumo como contexto ativo, sem sair da mesma sessao e sem perder o assunto: as mensagens antigas continuam na tela, o resumo guarda o que foi tratado e os tokens sao liberados na hora (util quando o limite do modelo enche ou o contexto estoura). Tambem esconde as mensagens internas da compactacao que apareciam como "[mensagem sem texto]" e destrava a sessao depois de um estouro de contexto.
+sha256=42aa5111b1e4af849516caf852d3efd72d9330b8f93deb0e6cfedf89f54cc330
